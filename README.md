@@ -35,6 +35,6 @@ Power inverters in data centers are prone to overheating and component wear. Pre
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/Hedil-Acheche/hedil-rul-predictor.git
-cd hedil-rul-predictor
+git clone https://github.com/Hedil-Acheche/rul-predictor.git
+cd rul-predictor
 docker-compose up --build
